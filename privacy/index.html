@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PostRelay Privacy Policy</title>
+<meta name="description" content="How PostRelay handles your data.">
+<link rel="icon" type="image/png" href="/icon-1024.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/postrelay.css">
+</head>
+<body><div class="wrap">
+<header><div class="logo">P</div><a href="/">PostRelay</a></header>
+<nav><a href="/">About</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
+<h1>Privacy Policy</h1>
+<p class="muted">Last updated 15 December 2026</p>
+<p>PostRelay is published by Little Italy (Eastbourne) Limited, a company registered in England and Wales (company no. 07783179) at 3-5 Carlisle Road, Eastbourne, East Sussex, BN21 4BT ("we"), and developed by The Uncharted Itinerary. Little Italy (Eastbourne) Limited is responsible for the information described in this policy. This policy explains what the PostRelay app for iPhone, iPad and Android does with your information. The short version: we don't sell your data, we don't show ads, and we don't use tracking or analytics tools.</p>
+<h2>What stays on your device</h2>
+<p>Drafts, photos you edit, captions, settings and history are stored on your phone or tablet. Sign-in tokens for your social accounts are kept in the iOS Keychain on iPhone and iPad, and in Android's encrypted storage on Android.</p>
+<h2>What goes through our server</h2>
+<ul>
+<li><strong>Signing in to social networks.</strong> Sign-in uses each network's official OAuth flow. Our server briefly handles the exchange so we can complete the sign-in; we never see your password.</li>
+<li><strong>Cloud scheduling (optional).</strong> If you turn on 24/7 cloud posting, the scheduled post, its media and the access needed to publish it are stored on our server (Cloudflare) until it's published or you delete it.</li>
+<li><strong>Publishing.</strong> When you post, the content goes to the networks you choose, under their own privacy policies.</li>
+</ul>
+<h2>AI features</h2>
+<p>By default, caption tools run on your device, with Apple Intelligence on iPhone and iPad or Gemini Nano on supported Android phones, and nothing leaves your device. If on-device AI isn't available and a cloud AI option is used, the caption text (and photo, for photo captions) is sent through our server to the AI provider (Anthropic or Google) to generate the result. It isn't used for advertising, and we don't keep it after the request.</p>
+<h2>Photos and camera</h2>
+<p>PostRelay only reads the photos you pick, or the photo you take, to attach to a post.</p>
+<h2>Purchases</h2>
+<p>On iPhone and iPad, subscriptions are handled by Apple. We never receive your payment details; the app only checks with Apple whether your subscription is active. The Android app doesn't sell anything yet.</p>
+<h2>YouTube and Google user data</h2>
+<p>If you connect a YouTube channel, PostRelay uses YouTube API Services for one thing: uploading a video you chose in the app to your own channel, with the title and description you wrote, when you tap Post.</p>
+<h3>What Google user data we access</h3>
+<ul>
+<li><strong>Permission we ask for:</strong> one Google permission, <code>youtube.upload</code> ("Manage your YouTube videos"), which lets PostRelay upload videos to your channel.</li>
+<li><strong>Data we send to Google:</strong> the video you picked, its title, its description and its privacy setting, when you tap Post.</li>
+<li><strong>Data we receive from Google:</strong> sign-in tokens (an access token and a refresh token) and, after an upload, the new video's ID so the app can link to it.</li>
+<li><strong>Data we don't access:</strong> we don't read, list, edit or delete your videos, comments, playlists, subscribers, channel details or analytics, and we don't see your Google password or email address.</li>
+</ul>
+<h3>How we use it</h3>
+<p>Only to upload the videos you choose to your own channel. We don't sell, rent or share Google user data, use it for advertising, or use it to train AI models. No person at PostRelay reads it.</p>
+<h3>How we protect it</h3>
+<ul>
+<li>You sign in on Google's own page, over HTTPS. Every connection between the app, our server and Google is encrypted with TLS.</li>
+<li>Our server (a Cloudflare Worker) swaps Google's sign-in code for tokens and holds them in Cloudflare's encrypted storage for at most 5 minutes, until the app collects them with a one-time code. The server copy is then deleted.</li>
+<li>The refresh token is stored only on your phone, in the iOS Keychain on iPhone and iPad, or encrypted with the Android Keystore on Android. Before each upload the app sends it over TLS to our server, which asks Google for a new access token and returns it without storing either token.</li>
+<li>The video goes straight from your phone to YouTube. It isn't stored on our server.</li>
+<li>Only the developer can reach our server and its settings. The Google client secret is kept as an encrypted server secret, never in the app.</li>
+</ul>
+<h3>Keeping and deleting it</h3>
+<p>Nothing from your Google account is kept on our server. You can remove PostRelay's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, or by removing the YouTube account in PostRelay, which deletes the tokens from your phone. To ask us to confirm or delete anything, email <a href="mailto:hello@uncharteditinerary.com">hello@uncharteditinerary.com</a>.</p>
+<h3>YouTube and Google terms</h3>
+<p>By connecting YouTube you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies to your use of YouTube.</p>
+<p>PostRelay's use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Children</h2>
+<p>PostRelay is not directed at children under 13.</p>
+<h2>Your choices</h2>
+<p>You can disconnect accounts, delete scheduled posts, or delete the app at any time. To ask what we hold or to have it deleted, email <a href="mailto:hello@uncharteditinerary.com">hello@uncharteditinerary.com</a>. UK and EU users have rights under the UK GDPR/GDPR, including access, correction and deletion.</p>
+<h2>Changes</h2>
+<p>We'll update this page if anything changes, and change the date above.</p>
+<footer>PostRelay is published by Little Italy (Eastbourne) Limited (company no. 07783179, 3-5 Carlisle Road, Eastbourne, BN21 4BT) and developed by The Uncharted Itinerary. &copy; 2026 Little Italy (Eastbourne) Limited. Contact: <a href="mailto:hello@uncharteditinerary.com">hello@uncharteditinerary.com</a></footer>
+</div></body></html>
