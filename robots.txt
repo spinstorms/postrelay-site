@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://littleitalyeastbourne.co.uk/sitemap.xml
