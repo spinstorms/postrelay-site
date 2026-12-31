@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PostRelay: write once, post everywhere</title>
-<meta name="description" content="PostRelay for iPhone, iPad and Android. Write one post and take it to all your social accounts, plan your week and get help with the words.">
+<meta name="description" content="PostRelay for iPhone, iPad and Android. Write one post and take it to all your social accounts, fit any photo without cropping it, and plan your week.">
 <link rel="canonical" href="https://postrelay.fyi/">
-<meta property="og:title" content="PostRelay: write once, post everywhere"><meta property="og:description" content="PostRelay for iPhone, iPad and Android. Write one post and take it to all your social accounts, plan your week and get help with the words."><meta property="og:url" content="https://postrelay.fyi/"><meta property="og:image" content="https://postrelay.fyi/art/share.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="PostRelay: write once, post everywhere"><meta property="og:description" content="PostRelay for iPhone, iPad and Android. Write one post and take it to all your social accounts, fit any photo without cropping it, and plan your week."><meta property="og:url" content="https://postrelay.fyi/"><meta property="og:image" content="https://postrelay.fyi/art/share.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6843841325">
 <link rel="icon" type="image/png" href="/icon-1024.png"><link rel="apple-touch-icon" href="/icon-1024.png">
 <link rel="stylesheet" href="/postrelay.css">
@@ -26,6 +26,9 @@
 </div>
 <div class="coming" id="direct"><div><h3>Direct posting is coming</h3><p>Soon PostRelay will post to Facebook, Instagram, Threads and Pinterest for you, without opening their apps, and straight to your TikTok profile. We're waiting for each network to approve it. It will work with Facebook Pages and Instagram business or creator accounts. Want to help test it? Email <a href="mailto:hello@uncharteditinerary.com?subject=PostRelay%3A%20testing%20direct%20posting">hello@uncharteditinerary.com</a> and say which networks you use.</p></div></div></section>
 <div class="scenes" style="margin-top:40px">
+<div class="scene full c-pink wing" id="wingspan"><div class="copy"><h2>Wingspan keeps your whole photo</h2><p>Posts are tall and most photos are wide, so something usually gets cut off. Wingspan leaves your photo as it is and carries the scene on above and below it: more sky, more sea, more road.</p><p>It works from the photo itself, on your phone or tablet, without using AI. It's free, and it's how PostRelay fits every photo until you choose another way.</p><p class="hint">Drag the slider to spread its wings.</p></div>
+<div class="spread"><div class="frame" style="--w:100"><img src="/art/wingspan-lagoon.webp" alt="A lagoon in the Maldives. The wide photo sits in the middle, and Wingspan has added more sky above and more sea below to make a tall 4:5 post." width="960" height="1200" loading="lazy"></div>
+<label><span>Your photo</span><input type="range" min="0" max="100" value="100" aria-label="How far Wingspan has spread the photo" oninput="this.closest('.spread').querySelector('.frame').style.setProperty('--w',this.value)"><span>With Wingspan</span></label></div></div>
 <div class="scene c-queue"><h2>Your whole week at a glance</h2><p>Planned posts, ideas and everything you've sent sit in the Queue. Set a weekly goal and the pigeon walks towards it as you post.</p><div class="shot"><img class="pet" src="/art/pigeon.webp" alt="" loading="lazy"><img src="/art/iphone-queue.webp" alt="The Queue on iPhone, with posts planned for today and tomorrow" width="640" height="1330" loading="lazy"></div></div>
 <div class="scene c-ai"><h2>Stuck for words? Ask for some</h2><p>Get a caption from your photo, or your own words made shorter, longer or translated into any of 24 languages.</p><div class="shot"><img class="pet" src="/art/parrot.webp" alt="" loading="lazy"><img src="/art/android-ai.webp" alt="AI Studio on Android, with buttons to add a hook, shorten or translate a caption" width="640" height="1346" loading="lazy"></div></div>
 <div class="scene full c-lilac"><div class="copy"><h2>A version for every network</h2><p>Short with hashtags for Instagram, longer for LinkedIn, one line for TikTok. PostRelay writes them from your post and you can change any of them before you send.</p><p>Then check how each one will look, crop included.</p></div><div class="shot"><img class="pet" src="/art/penguin.webp" alt="" loading="lazy"><img src="/art/iphone-linkedin.webp" alt="The same puffin post on iPhone, with its LinkedIn version open" width="640" height="1330" loading="lazy"></div></div>
@@ -33,9 +36,9 @@
 <div class="scene c-feeds"><h2>Never lose an idea</h2><p>Jot it down, give it a tag and come back when you're ready. On Apple Watch you can speak it.</p><div class="shot"><img class="pet" src="/art/dapper.svg" alt="" loading="lazy"><img src="/art/iphone-ideas.webp" alt="A list of tagged ideas on iPhone" width="640" height="1330" loading="lazy"></div></div>
 </div>
 <section class="plain" id="fit"><h2>Fit any photo</h2>
-<p class="lead">Posts are 4:5 and stories are 9:16, but your photos aren't. Pick how PostRelay fills the space. All of these are free.</p>
+<p class="lead">Posts are 4:5 and stories are 9:16, but your photos aren't. PostRelay starts with Wingspan, and you can switch to another. All four are free.</p>
 <div class="ways four">
-<div style="--c:var(--feeds)"><h3>Wingspan</h3><p>Keeps the whole photo and carries the backdrop on around it.</p></div>
+<div style="--c:var(--feeds)"><h3>Wingspan</h3><p>Keeps the whole photo and carries the scene on around it. <a href="#wingspan">See it work</a>.</p></div>
 <div style="--c:var(--ai)"><h3>Smart Fill</h3><p>Zooms in on the main subject. Pinch and drag to change the crop.</p></div>
 <div style="--c:var(--queue)"><h3>Edge-Blend</h3><p>Keeps the whole photo and blends its edges into the space around it.</p></div>
 <div style="--c:var(--sky)"><h3>Blur Frame</h3><p>Puts a blurred copy of the photo behind it.</p></div>
